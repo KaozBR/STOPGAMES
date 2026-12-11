@@ -29,17 +29,17 @@ const accessories = [
   {
     title: "Memory Card PS2 8MB",
     category: "PlayStation 2 · Memory Cards",
-    image: "assets/accessories/memory-card-8gb.jpg"
+    image: "assets/accessories/memory-card-8mb.jpg"
   },
   {
     title: "Memory Card PS2 16MB",
     category: "PlayStation 2 · Memory Cards",
-    image: "assets/accessories/memory-card-16gb.jpg"
+    image: "assets/accessories/memory-card-16mb.jpg"
   },
   {
     title: "Memory Card PS2 32MB",
     category: "PlayStation 2 · Memory Cards",
-    image: "assets/accessories/memory-card-32gb.jpg"
+    image: "assets/accessories/memory-card-32mb.jpg"
   },
   {
     title: "Memory Card PS2 64MB",
@@ -86,7 +86,7 @@ const accessories = [
     image: "assets/accessories/accessory-xbox360-e-power-supply.jpg"
   },
   {
-    title: "Conversor P2 x HDMI KNUP",
+    title: "Conversor P2 x HDMI",
     category: "Conversores · KNUP",
     image: "assets/accessories/conversor-p2-hdmi-knup.jpg"
   },
