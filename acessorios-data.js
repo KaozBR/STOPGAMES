@@ -66,7 +66,7 @@ const accessories = [
     category: "Xbox 360 · Controles",
     image: "assets/accessories/accessory-xbox360-wired.png"
   }
-];
+
 
 window.catalogConfig = {
   kind: "accessory",
@@ -91,3 +91,4 @@ window.catalogConfig = {
   }
 
 };
+];
