@@ -1590,3 +1590,44 @@ footer span:first-child {
     width: min(100% - 28px, 1180px);
   }
 }
+
+/* NOVA CAPA PRINCIPAL STOPGAMES */
+.home-shell {
+    align-content: start;
+    padding: 35px 0 40px;
+}
+
+.home-intro {
+    width: min(100%, 1000px);
+    margin: 0 auto 24px;
+    text-align: center;
+}
+
+.home-banner {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 1000px;
+    margin: 0 auto;
+    object-fit: contain;
+    border: none;
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+/* Ajuste para celulares */
+@media (max-width: 560px) {
+    .home-shell {
+        padding: 20px 0 30px;
+    }
+
+    .home-intro {
+        width: 100%;
+        margin-bottom: 18px;
+    }
+
+    .home-banner {
+        width: 100%;
+        border-radius: 6px;
+    }
+}
