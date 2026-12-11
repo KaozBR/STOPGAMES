@@ -73,22 +73,5 @@ window.catalogConfig = {
   platform: "ACESSÓRIOS",
   contactForPrice: true,
   items: accessories
-  
-  {
-    title: "Memory Card PS2 8GB",
-    category: "PlayStation 2 · Memory Cards",
-    image: "assets/accessories/memory-card-8gb.jpg"
-  },
-  {
-    title: "Memory Card PS2 16GB",
-    category: "PlayStation 2 · Memory Cards",
-    image: "assets/accessories/memory-card-16gb.jpg"
-  },
-  {
-    title: "Memory Card PS2 32GB",
-    category: "PlayStation 2 · Memory Cards",
-    image: "assets/accessories/memory-card-32gb.jpg"
-  }
-
-};
+  };
 ];
