@@ -65,9 +65,8 @@ const accessories = [
     title: "Controle Xbox 360 com fio USB — Preto",
     category: "Xbox 360 · Controles",
     image: "assets/accessories/accessory-xbox360-wired.png"
-  }
-
-
+  },
+  { 
 window.catalogConfig = {
   kind: "accessory",
   platform: "ACESSÓRIOS",
