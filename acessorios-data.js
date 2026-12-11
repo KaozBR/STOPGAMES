@@ -1,3 +1,4 @@
+
 const accessories = [
   {
     title: "PlayStation 2 com OPL",
@@ -61,33 +62,31 @@ const accessories = [
     category: "Xbox 360 · Controles",
     image: "assets/accessories/accessory-xbox360-wireless.png"
   },
-  
-    {
-        title: "Controle Xbox 360 com fio USB – Preto",
-        category: "Xbox 360 · Controles",
-        image: "assets/accessories/accessory-xbox360-wired.png"
-    },
-    {
-        title: "Memory Card PS2 8GB",
-        category: "PlayStation 2 · Memory Cards",
-        image: "assets/accessories/memory-card-8gb.jpg"
-    },
-    {
-        title: "Memory Card PS2 16GB",
-        category: "PlayStation 2 · Memory Cards",
-        image: "assets/accessories/memory-card-16gb.jpg"
-    },
-    {
-        title: "Memory Card PS2 32GB",
-        category: "PlayStation 2 · Memory Cards",
-        image: "assets/accessories/memory-card-32gb.jpg"
-    }
+  {
+    title: "Controle Xbox 360 com fio USB — Preto",
+    category: "Xbox 360 · Controles",
+    image: "assets/accessories/accessory-xbox360-wired.png"
+  },
+  {
+    title: "Memory Card PS2 8GB",
+    category: "PlayStation 2 · Memory Cards",
+    image: "assets/accessories/memory-card-8gb.jpg"
+  },
+  {
+    title: "Memory Card PS2 16GB",
+    category: "PlayStation 2 · Memory Cards",
+    image: "assets/accessories/memory-card-16gb.jpg"
+  },
+  {
+    title: "Memory Card PS2 32GB",
+    category: "PlayStation 2 · Memory Cards",
+    image: "assets/accessories/memory-card-32gb.jpg"
+  }
 ];
 
 window.catalogConfig = {
-    kind: "accessory",
-    platform: "ACESSÓRIOS",
-    contactForPrice: true,
-    items: accessories
+  kind: "accessory",
+  platform: "ACESSÓRIOS",
+  contactForPrice: true,
+  items: accessories
 };
-
