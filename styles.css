@@ -1631,3 +1631,61 @@ footer span:first-child {
         border-radius: 6px;
     }
 }
+
+/* ===== CAPA PRINCIPAL STOPGAMES ===== */
+
+.home-shell {
+    width: 100%;
+    align-content: start;
+    justify-items: center;
+    padding: 35px 24px 40px;
+}
+
+.home-intro {
+    width: min(1100px, 100%);
+    margin: 0 auto 22px;
+    text-align: center;
+}
+
+.home-banner {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Categorias */
+.category-grid {
+    width: min(1100px, 100%);
+    margin: 0 auto;
+    gap: 16px;
+}
+
+.category-card {
+    min-height: 115px;
+}
+
+/* Celulares */
+@media (max-width: 720px) {
+    .home-shell {
+        padding: 20px 14px 30px;
+    }
+
+    .home-intro {
+        margin-bottom: 18px;
+    }
+
+    .category-grid {
+        width: 100%;
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        min-height: 90px;
+    }
+}
