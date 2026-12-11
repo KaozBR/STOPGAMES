@@ -90,3 +90,4 @@ window.catalogConfig = {
   contactForPrice: true,
   items: accessories
 };
+
