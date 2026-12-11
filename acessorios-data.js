@@ -68,17 +68,17 @@ const accessories = [
     image: "assets/accessories/accessory-xbox360-wired.png"
   },
   {
-    title: "Memory Card PS2 8GB",
+    title: "Memory Card PS2 8MB",
     category: "PlayStation 2 · Memory Cards",
     image: "assets/accessories/memory-card-8gb.jpg"
   },
   {
-    title: "Memory Card PS2 16GB",
+    title: "Memory Card PS2 16MB",
     category: "PlayStation 2 · Memory Cards",
     image: "assets/accessories/memory-card-16gb.jpg"
   },
   {
-    title: "Memory Card PS2 32GB",
+    title: "Memory Card PS2 32MB",
     category: "PlayStation 2 · Memory Cards",
     image: "assets/accessories/memory-card-32gb.jpg"
   }
